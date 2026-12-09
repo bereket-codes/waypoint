@@ -1,0 +1,35 @@
+{
+  "name": "waypoint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Waypoint — your next opportunity, better organized.",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c magenta,cyan \"npm run dev -w @waypoint/api\" \"npm run dev -w @waypoint/web\"",
+    "dev:api": "npm run dev -w @waypoint/api",
+    "dev:web": "npm run dev -w @waypoint/web",
+    "start:prod": "concurrently -n api,web -c magenta,cyan \"npm run start:prod -w @waypoint/api\" \"npm run start:prod -w @waypoint/web\"",
+    "build": "npm run build -w @waypoint/api && npm run build -w @waypoint/web",
+    "typecheck": "npm run typecheck -w @waypoint/api && npm run typecheck -w @waypoint/web",
+    "db:migrate": "npm run db:migrate -w @waypoint/api",
+    "db:push": "npm run db:push -w @waypoint/api",
+    "db:seed": "npm run db:seed -w @waypoint/api",
+    "db:deploy": "npm run db:deploy -w @waypoint/api",
+    "db:reset": "npm run db:reset -w @waypoint/api",
+    "db:studio": "npm run db:studio -w @waypoint/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "prisma@6.19.3": true,
+    "@prisma/client@6.19.3": true,
+    "@prisma/engines@6.19.3": true,
+    "esbuild@0.28.2": true
+  }
+}

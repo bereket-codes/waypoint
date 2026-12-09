@@ -21,7 +21,7 @@ import type { DashboardStats } from "@/types";
 import { Dropdown, DropdownItem, DropdownLabel } from "@/components/ui/dropdown";
 
 const NAV = [
-  { href: "/", label: "Overview", icon: LayoutDashboard },
+  { href: "/dashboard", label: "Overview", icon: LayoutDashboard },
   { href: "/applications", label: "Applications", icon: Briefcase },
   { href: "/interviews", label: "Interviews", icon: CalendarDays },
   { href: "/follow-ups", label: "Follow-ups", icon: BellRing },
@@ -29,7 +29,6 @@ const NAV = [
 ];
 
 function useActive(pathname: string, href: string) {
-  if (href === "/") return pathname === "/";
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
@@ -61,7 +60,7 @@ export function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
     <div className="flex h-full flex-col">
       <div className="flex items-center gap-2.5 px-5 pb-5 pt-6">
         <Link
-          href="/"
+          href="/dashboard"
           onClick={onNavigate}
           className="flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
         >

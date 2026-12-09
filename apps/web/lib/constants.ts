@@ -87,7 +87,7 @@ export const INTERVIEW_TYPE_LABELS: Record<InterviewType, string> = {
 };
 
 export const NAV_ITEMS = [
-  { href: "/", label: "Overview", icon: "overview" as const },
+  { href: "/dashboard", label: "Overview", icon: "overview" as const },
   { href: "/applications", label: "Applications", icon: "applications" as const },
   { href: "/interviews", label: "Interviews", icon: "interviews" as const },
   { href: "/follow-ups", label: "Follow-ups", icon: "followups" as const },

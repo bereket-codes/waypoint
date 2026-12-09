@@ -24,7 +24,7 @@ import { cn, dueState, initials, relativeDueLabel } from "@/lib/utils";
 import type { Application, ApplicationListResult, DashboardStats, FollowUp } from "@/types";
 
 const TITLES: Record<string, string> = {
-  "/": "Overview",
+  "/dashboard": "Overview",
   "/applications": "Applications",
   "/interviews": "Interviews",
   "/follow-ups": "Follow-ups",

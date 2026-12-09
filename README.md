@@ -1,5 +1,10 @@
 # Waypoint
 
+**Live demo:** https://waypoint-web-1l1h.onrender.com  
+**API:** https://waypoint-api-t4o0.onrender.com (health check: `/api/health`)
+
+> The demo runs on Render's free plan. After 15 minutes with no visitors, the first page load can take about a minute while the service wakes up.
+
 **Your next opportunity, better organized.**
 
 Waypoint is a full-stack job application workspace: track applications through every stage, schedule interviews, keep follow-ups from slipping, and see the whole search at a glance.
@@ -9,6 +14,10 @@ Waypoint is a full-stack job application workspace: track applications through e
 - **Database:** PostgreSQL · Prisma ORM
 
 ---
+
+## The landing page
+
+The root URL `/` is a public landing page. **Open demo** goes straight to the workspace at `/dashboard`. **Sign in** opens `/login`, which is a demo entry point: any email and password work, and no account is created.
 
 ## Project structure
 

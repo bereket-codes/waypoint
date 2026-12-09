@@ -17,6 +17,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Dropdown, DropdownDivider, DropdownItem, DropdownLabel } from "@/components/ui/dropdown";
 import { useApplicationModal } from "@/components/providers/application-modal-provider";
+import { HowItWorksButton } from "@/components/shell/how-it-works";
 import { useApiResource, useDebouncedValue } from "@/hooks/useData";
 import { api } from "@/lib/api";
 import { USER } from "@/lib/constants";
@@ -325,6 +326,7 @@ export function Topbar({ onOpenMenu }: { onOpenMenu: () => void }) {
 
         <div className="ml-auto flex items-center gap-2">
           <GlobalSearch />
+          <HowItWorksButton />
           <NotificationsMenu />
           <div className="hidden h-6 w-px bg-line sm:block" />
           <ProfileMenu />

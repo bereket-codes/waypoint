@@ -246,9 +246,9 @@ export default function LandingPage() {
 
           <dl className="mt-10 grid max-w-md grid-cols-3 gap-4 border-t border-line pt-6">
             {[
-              { value: "3", label: "Tracked stages" },
-              { value: "1", label: "Place for everything" },
-              { value: "0", label: "Spreadsheets" },
+              { value: "18", label: "Sample applications" },
+              { value: "4", label: "Interviews booked" },
+              { value: "0", label: "Accounts needed" },
             ].map((item) => (
               <div key={item.label}>
                 <dt className="text-[20px] font-semibold leading-none text-ink tabular">

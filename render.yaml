@@ -18,7 +18,7 @@ services:
           name: waypoint-db
           property: connectionString
       - key: CORS_ORIGIN
-        value: https://waypoint-web.onrender.com
+        value: https://waypoint-web-1l1h.onrender.com
       - key: SEED_DEMO
         value: "true"
 
@@ -33,7 +33,7 @@ services:
       - key: NODE_ENV
         value: production
       - key: API_INTERNAL_URL
-        value: https://waypoint-api.onrender.com
+        value: https://waypoint-api-t4o0.onrender.com
 
 databases:
   - name: waypoint-db
